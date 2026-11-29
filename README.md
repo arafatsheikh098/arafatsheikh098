@@ -87,7 +87,7 @@ Most of my work is full-stack, using **Python/FastAPI** or **TypeScript/React**,
 <tr><td><a href="https://github.com/arafatsheikh098/weave"><b>weave</b></a></td><td>Real-time collaborative LaTeX &amp; Markdown editor on a CRDT written from scratch: live cursors, offline editing, sandboxed PDF compile. TypeScript · React · Node · Postgres</td><td><code>TypeScript</code></td><td align="right"></td></tr>
 <tr><td><a href="https://github.com/arafatsheikh098/bus-ticket-booking"><b>bus-ticket-booking</b></a></td><td>Intercity bus ticket booking for Bangladesh: live seat maps, 5-minute seat holds with Postgres row locks, and a chaos-tested payment flow. FastAPI, PostgreSQL, React, WebSockets, Docker.</td><td><code>Python</code></td><td align="right"></td></tr>
 <tr><td><a href="https://github.com/arafatsheikh098/floodwatch-ctg"><b>floodwatch-ctg</b></a></td><td>Crowdsourced waterlogging map for Chattogram: phone reports with photos, live rainfall, ward-level flood risk and Telegram alerts. Bangla/English · FastAPI · PostGIS · React</td><td><code>Python</code></td><td align="right"></td></tr>
-<tr><td><a href="https://github.com/arafatsheikh098/mohasorok"><b>mohasorok</b></a></td><td>মহাসড়ক Mohasorok: Bangladesh bus simulator in the browser (Dhaka ⇄ Chattogram, N1)</td><td><code>JavaScript</code></td><td align="right"></td></tr>
+<tr><td><a href="https://github.com/arafatsheikh098/mohasorok"><b>mohasorok</b></a></td><td>মহাসড়ক Mohasorok: free Bangladesh bus simulator in your browser. v2: all 64 zillas, ferries, Explore mode and Race with friends (shared traffic). v1: classic Dhaka ⇄ Chattogram N1.</td><td><code>JavaScript</code></td><td align="right"></td></tr>
 <tr><td><a href="https://github.com/arafatsheikh098/Service_Technician_Finder_Project"><b>Service_Technician_Finder_Project</b></a></td><td>Geo-aware home-services marketplace: find, book and live-track verified technicians. React · TypeScript · PostGIS · Socket.IO · Docker</td><td><code>TypeScript</code></td><td align="right"></td></tr>
 <tr><td><a href="https://github.com/arafatsheikh098/CampusRide"><b>CampusRide</b></a></td><td>CampusRide is a service that lets students offer and find shared rides between named pickup points. Verified-student commute sharing for a single campus.</td><td><code>Python</code></td><td align="right"></td></tr>
 </table>
@@ -175,5 +175,5 @@ Most of my work is full-stack, using **Python/FastAPI** or **TypeScript/React**,
 
 <p align="center"><sub>
 ✨ Like this profile? It's a template. Open <a href="https://github.com/arafatsheikh098/arafatsheikh098"><b>arafatsheikh098/arafatsheikh098</b></a>, click <b>Use this template</b>, edit <code>profile.yml</code>, and the daily Action builds yours.
-<br>Cards are drawn from live GitHub &amp; Codeforces data · last refreshed 28 Nov 2026
+<br>Cards are drawn from live GitHub &amp; Codeforces data · last refreshed 29 Nov 2026
 </sub></p>
