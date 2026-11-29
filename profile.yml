@@ -72,9 +72,9 @@ featured:
     stack: [Python, PyTorch, OpenCV]
     tag: Vision
   - repo: mohasorok
-    shots: [./assets/shots/mohasorok-chase.jpg, ./assets/shots/mohasorok-cab.jpg]
+    shots: [./assets/shots/mohasorok-v2-terminal.jpg, ./assets/shots/mohasorok-v2-map.jpg, ./assets/shots/mohasorok-v2-menu.jpg]
     title: Mohasorok
-    stack: [JavaScript, three.js, WebGL]
+    stack: [three.js, WebGL, WebSockets, Durable Objects]
     tag: Game
   - repo: photomate
     shots: [docs/home.png, docs/passport.png, docs/compress-dark.png]
