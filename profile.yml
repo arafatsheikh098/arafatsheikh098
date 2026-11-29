@@ -20,7 +20,7 @@ taglines:
 about:
   - I'm a CSE student at the **University of Chittagong** who likes turning messy real-world problems into software that's easy to use.
   - Most of my work is full-stack, using **Python/FastAPI** or **TypeScript/React**, with a soft spot for maps, real-time sync and the occasional compiler.
-now_building: a Bangladesh bus-driving simulator in Unreal Engine 5
+now_building: Mohasorok, a Bangladesh bus simulator you play in the browser
 
 # "New here?" guide: helps visitors pick where to start.
 start_here:
