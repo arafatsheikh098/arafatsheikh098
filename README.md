@@ -23,7 +23,7 @@ I'm a CSE student at the **University of Chittagong** who likes turning messy re
 
 Most of my work is full-stack, using **Python/FastAPI** or **TypeScript/React**, with a soft spot for maps, real-time sync and the occasional compiler.
 
-🔨 **Now building:** a Bangladesh bus-driving simulator in Unreal Engine 5 &nbsp;·&nbsp; 📍 Chattogram, Bangladesh
+🔨 **Now building:** Mohasorok, a Bangladesh bus simulator you play in the browser &nbsp;·&nbsp; 📍 Chattogram, Bangladesh
 
 ### New here? Start with one of these
 
