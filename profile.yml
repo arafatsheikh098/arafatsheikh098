@@ -15,11 +15,13 @@ taglines:
   - I build real-time and geo-aware systems
   - CRDTs, PostGIS, WebSockets, FastAPI
   - Competitive programmer on Codeforces
+  - ICPC 2026 Dhaka Regional onsite qualifier
   - Shipping tools people in Chattogram actually use
 
 about:
   - I'm a CSE student at the **University of Chittagong** who likes turning messy real-world problems into software that's easy to use.
   - Most of my work is full-stack, using **Python/FastAPI** or **TypeScript/React**, with a soft spot for maps, real-time sync and the occasional compiler.
+  - 🏆 My team **CU_undefined** qualified for the onsite contest of **The 2026 ICPC Asia Dhaka Regional**.
 now_building: Mohasorok, a Bangladesh bus simulator you play in the browser
 
 # "New here?" guide: helps visitors pick where to start.
@@ -39,6 +41,9 @@ start_here:
   - like: Learning ML from zero
     repo: learnai
     why: 33 playable lessons on ML, deep learning and Transformers
+  - like: Becoming an AI engineer
+    repo: ai-engineer-roadmap
+    why: 10 steps from Python to shipping LLM, RAG and agent apps
 
 # Big cards with a screenshot slideshow in a browser frame.
 # `shots` are paths inside that repo, or ./paths to images kept in this
@@ -91,6 +96,11 @@ featured:
     title: LearnAI
     stack: [JavaScript, Canvas, No build step]
     tag: Education
+  - repo: ai-engineer-roadmap
+    shots: [./assets/shots/roadmap-home.jpg, ./assets/shots/roadmap-dl.jpg, ./assets/shots/roadmap-rag.jpg]
+    title: AI Engineer Roadmap
+    stack: [JavaScript, Python, FastAPI, Docker]
+    tag: Education
 
 # "In pictures" strip: smaller screenshot thumbnails of more projects.
 gallery:
@@ -111,7 +121,7 @@ gallery:
 # Every repo, grouped. Repos not listed land in "More".
 categories:
   Real-time & geo: [weave, bus-ticket-booking, floodwatch-ctg, mohasorok, Service_Technician_Finder_Project, CampusRide]
-  AI, ML & vision: [learnai, DocMind, ArborVision, LeafCheck, image-datacheck, Text-Extractor]
+  AI, ML & vision: [ai-engineer-roadmap, learnai, DocMind, ArborVision, LeafCheck, image-datacheck, Text-Extractor]
   Products & tools: [photomate, Stratum, SplitMate, PocketLedger, ShopDesk, BloodLinK, CampusFound, DeptHub]
   Systems & CP: [upsolve, MiniLang-Compiler, OS-Based-Custom-Search-Engine, BUP-CSE-Fest-2026-Hackathon-Preliminary]
   Early web work: [University_Webpage, University-Website-Design, NewsPaper_Site, blog_site, healthcare-frontend]
