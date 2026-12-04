@@ -23,6 +23,8 @@ I'm a CSE student at the **University of Chittagong** who likes turning messy re
 
 Most of my work is full-stack, using **Python/FastAPI** or **TypeScript/React**, with a soft spot for maps, real-time sync and the occasional compiler.
 
+🏆 My team **CU_undefined** qualified for the onsite contest of **The 2026 ICPC Asia Dhaka Regional**.
+
 🔨 **Now building:** Mohasorok, a Bangladesh bus simulator you play in the browser &nbsp;·&nbsp; 📍 Chattogram, Bangladesh
 
 ### New here? Start with one of these
@@ -33,6 +35,7 @@ Most of my work is full-stack, using **Python/FastAPI** or **TypeScript/React**,
 <tr><td>If you like <b>Competitive programming</b></td><td><a href="https://github.com/arafatsheikh098/upsolve"><b>upsolve</b></a></td><td>Finds your weakest Codeforces tags and plans practice</td></tr>
 <tr><td>If you like <b>Applied AI</b></td><td><a href="https://github.com/arafatsheikh098/DocMind"><b>DocMind</b></a></td><td>Ask your PDFs questions, get answers with page citations</td></tr>
 <tr><td>If you like <b>Learning ML from zero</b></td><td><a href="https://github.com/arafatsheikh098/learnai"><b>learnai</b></a></td><td>33 playable lessons on ML, deep learning and Transformers</td></tr>
+<tr><td>If you like <b>Becoming an AI engineer</b></td><td><a href="https://github.com/arafatsheikh098/ai-engineer-roadmap"><b>ai-engineer-roadmap</b></a></td><td>10 steps from Python to shipping LLM, RAG and agent apps</td></tr>
 </table>
 
 ## Featured projects
@@ -62,6 +65,11 @@ Most of my work is full-stack, using **Python/FastAPI** or **TypeScript/React**,
 <p align="center">
 <a href="https://github.com/arafatsheikh098/bus-ticket-booking"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/bus-ticket-booking-dark.svg"><img src="assets/projects/bus-ticket-booking-light.svg" alt="Bus Ticket Booking" width="49%"></picture></a>
 <a href="https://github.com/arafatsheikh098/learnai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/learnai-dark.svg"><img src="assets/projects/learnai-light.svg" alt="LearnAI" width="49%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/arafatsheikh098/ai-engineer-roadmap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ai-engineer-roadmap-dark.svg"><img src="assets/projects/ai-engineer-roadmap-light.svg" alt="AI Engineer Roadmap" width="49%"></picture></a>
+
 </p>
 
 ### More projects in pictures
@@ -94,9 +102,10 @@ Most of my work is full-stack, using **Python/FastAPI** or **TypeScript/React**,
 </details>
 
 <details>
-<summary><b>AI, ML &amp; vision</b> &nbsp;<sub>6 repos</sub></summary>
+<summary><b>AI, ML &amp; vision</b> &nbsp;<sub>7 repos</sub></summary>
 <br>
 <table>
+<tr><td><a href="https://github.com/arafatsheikh098/ai-engineer-roadmap"><b>ai-engineer-roadmap</b></a></td><td>A free, interactive 10-step AI Engineer Roadmap: Python, maths, ML, deep learning, LLMs, RAG, agents, evals, production and three real projects.</td><td><code>HTML</code></td><td align="right"></td></tr>
 <tr><td><a href="https://github.com/arafatsheikh098/learnai"><b>learnai</b></a></td><td>Learn Machine Learning, Deep Learning &amp; AI architectures (ANN, CNN, Transformer) by playing with them — 33 interactive lessons in plain words, live visuals, quizzes. Free, no sign-up, works offline.</td><td><code>HTML</code></td><td align="right"></td></tr>
 <tr><td><a href="https://github.com/arafatsheikh098/DocMind"><b>DocMind</b></a></td><td>Ask questions about your own PDF research papers and technical documents, and get answers that cite the exact page they came from — or an explicit &quot;I don&#x27;t know&quot; when your documents do not contain the answer.</td><td><code>Python</code></td><td align="right"></td></tr>
 <tr><td><a href="https://github.com/arafatsheikh098/ArborVision"><b>ArborVision</b></a></td><td>Computer Vision Benchmarking Platform — upload images, run multiple vision models side-by-side, and compare their predictions and metrics (classification, instance segmentation, precision/recall/F1, inference time).</td><td><code>Python</code></td><td align="right"></td></tr>
