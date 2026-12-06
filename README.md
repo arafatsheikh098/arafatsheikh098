@@ -36,6 +36,7 @@ Most of my work is full-stack, using **Python/FastAPI** or **TypeScript/React**,
 <tr><td>If you like <b>Applied AI</b></td><td><a href="https://github.com/arafatsheikh098/DocMind"><b>DocMind</b></a></td><td>Ask your PDFs questions, get answers with page citations</td></tr>
 <tr><td>If you like <b>Learning ML from zero</b></td><td><a href="https://github.com/arafatsheikh098/learnai"><b>learnai</b></a></td><td>33 playable lessons on ML, deep learning and Transformers</td></tr>
 <tr><td>If you like <b>Becoming an AI engineer</b></td><td><a href="https://github.com/arafatsheikh098/ai-engineer-roadmap"><b>ai-engineer-roadmap</b></a></td><td>10 steps from Python to shipping LLM, RAG and agent apps</td></tr>
+<tr><td>If you like <b>Revising for exams &amp; interviews</b></td><td><a href="https://github.com/arafatsheikh098/cse-recall"><b>cse-recall</b></a></td><td>Notes, flashcards, quizzes and interview Q&amp;A for 32 CSE courses</td></tr>
 </table>
 
 ## Featured projects
@@ -69,7 +70,7 @@ Most of my work is full-stack, using **Python/FastAPI** or **TypeScript/React**,
 
 <p align="center">
 <a href="https://github.com/arafatsheikh098/ai-engineer-roadmap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ai-engineer-roadmap-dark.svg"><img src="assets/projects/ai-engineer-roadmap-light.svg" alt="AI Engineer Roadmap" width="49%"></picture></a>
-
+<a href="https://github.com/arafatsheikh098/cse-recall"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/cse-recall-dark.svg"><img src="assets/projects/cse-recall-light.svg" alt="CSE Recall" width="49%"></picture></a>
 </p>
 
 ### More projects in pictures
@@ -116,9 +117,10 @@ Most of my work is full-stack, using **Python/FastAPI** or **TypeScript/React**,
 </details>
 
 <details>
-<summary><b>Products &amp; tools</b> &nbsp;<sub>8 repos</sub></summary>
+<summary><b>Products &amp; tools</b> &nbsp;<sub>9 repos</sub></summary>
 <br>
 <table>
+<tr><td><a href="https://github.com/arafatsheikh098/cse-recall"><b>cse-recall</b></a></td><td>Revise every course from your CSE degree, fast: notes, cheat sheets, flashcards, quizzes and interview Q&amp;A for 32 courses.</td><td><code>MDX</code></td><td align="right"></td></tr>
 <tr><td><a href="https://github.com/arafatsheikh098/photomate"><b>photomate</b></a></td><td>Free image resizer, compressor &amp; passport photo maker that runs in your browser: compress to KB, resize, convert, remove background, signature 300x80, images to PDF. No upload.</td><td><code>TypeScript</code></td><td align="right"></td></tr>
 <tr><td><a href="https://github.com/arafatsheikh098/Stratum"><b>Stratum</b></a></td><td>Stratum is an enterprise-grade, full-stack Project Management and Issue Tracking SaaS platform. It features JWT-based role authorization, interactive drag-and-drop Kanban boards, sprint burndown velocity metrics, subtask checklists, in-app notifications, and audit logging.</td><td><code>JavaScript</code></td><td align="right"></td></tr>
 <tr><td><a href="https://github.com/arafatsheikh098/SplitMate"><b>SplitMate</b></a></td><td>Shared expenses and balances for friend groups. Everything is computed from the ledger on every read, so balances can never drift.</td><td><code>Python</code></td><td align="right"></td></tr>
