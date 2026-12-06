@@ -44,6 +44,9 @@ start_here:
   - like: Becoming an AI engineer
     repo: ai-engineer-roadmap
     why: 10 steps from Python to shipping LLM, RAG and agent apps
+  - like: Revising for exams & interviews
+    repo: cse-recall
+    why: Notes, flashcards, quizzes and interview Q&A for 32 CSE courses
 
 # Big cards with a screenshot slideshow in a browser frame.
 # `shots` are paths inside that repo, or ./paths to images kept in this
@@ -101,6 +104,11 @@ featured:
     title: AI Engineer Roadmap
     stack: [JavaScript, Python, FastAPI, Docker]
     tag: Education
+  - repo: cse-recall
+    shots: [./assets/shots/cse-recall-home.jpg, ./assets/shots/cse-recall-notes.jpg, ./assets/shots/cse-recall-quiz.jpg]
+    title: CSE Recall
+    stack: [Astro, React, MDX, Pagefind]
+    tag: Education
 
 # "In pictures" strip: smaller screenshot thumbnails of more projects.
 gallery:
@@ -122,7 +130,7 @@ gallery:
 categories:
   Real-time & geo: [weave, bus-ticket-booking, floodwatch-ctg, mohasorok, Service_Technician_Finder_Project, CampusRide]
   AI, ML & vision: [ai-engineer-roadmap, learnai, DocMind, ArborVision, LeafCheck, image-datacheck, Text-Extractor]
-  Products & tools: [photomate, Stratum, SplitMate, PocketLedger, ShopDesk, BloodLinK, CampusFound, DeptHub]
+  Products & tools: [cse-recall, photomate, Stratum, SplitMate, PocketLedger, ShopDesk, BloodLinK, CampusFound, DeptHub]
   Systems & CP: [upsolve, MiniLang-Compiler, OS-Based-Custom-Search-Engine, BUP-CSE-Fest-2026-Hackathon-Preliminary]
   Early web work: [University_Webpage, University-Website-Design, NewsPaper_Site, blog_site, healthcare-frontend]
 
